@@ -450,8 +450,8 @@
       "posted": true,
       "media_id": "18135210244764710",
       "posted_at": "2026-12-02T18:53:35+09:00",
-      "story_posted": false,
-      "story_media_id": null,
+      "story_posted": true,
+      "story_media_id": "18128251753706488",
       "story_image_url": "https://raw.githubusercontent.com/palacchi/soyluna-lp/main/ig/story/s27.jpg",
       "story_video_url": "https://raw.githubusercontent.com/palacchi/soyluna-lp/main/ig/storyv/s27.mp4"
     },
